@@ -15,7 +15,7 @@ class NanoDB {
     const bucketMap = new Map();
     for (const [key, entry] of this.store.entries()) {
       if (this._isExpired(entry)) continue;
-      this._addToIndexMap(bucketMap, key, entry.value);
+      this._addToIndexMap(bucketMap, key, entry.value, field);
     }
     this.indexes.set(field, bucketMap);
   }
