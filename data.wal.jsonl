@@ -1,0 +1,7 @@
+{"op":"SET","key":"user:101","value":{"name":"Alice","role":"admin"},"ts":1797012387671}
+{"op":"SET","key":"user:102","value":{"name":"Bob","role":"analyst"},"ts":1797012387671}
+{"op":"SET","key":"session:abc","value":{"userId":101,"ip":"127.0.0.1"},"ts":1797012387671}
+{"op":"SET","key":"user:201","value":{"name":"Grace","role":"engineer"},"expiresAt":null,"ts":1797012612597}
+{"op":"SET","key":"user:202","value":{"name":"Linus","role":"admin"},"expiresAt":null,"ts":1797012612597}
+{"op":"SET","key":"otp:991","value":{"code":"849201"},"expiresAt":1797012612747,"ts":1797012612597}
+{"op":"DEL","key":"otp:991","ts":1797012612817}

@@ -1,0 +1,14 @@
+{
+  "name": "nano-db",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js Embedded Document Database with WAL Persistence, Secondary Indexes & Live Web Studio",
+  "main": "src/engine.js",
+  "bin": {
+    "nano-db": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}

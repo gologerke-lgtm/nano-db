@@ -1,1 +1,6 @@
-*.jsonl
+node_modules/
+data/
+*.wal
+*.tmp
+*.zip
+.DS_Store

@@ -1,0 +1,2 @@
+{"op":"SET","key":"user:301","value":{"name":"Ada","role":"admin"},"expiresAt":null,"ts":1797012682431}
+{"op":"SET","key":"user:302","value":{"name":"Alan","role":"analyst"},"expiresAt":null,"ts":1797012682431}
